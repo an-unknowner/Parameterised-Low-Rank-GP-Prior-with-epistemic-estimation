@@ -1,0 +1,16 @@
+{
+  "dynamics": "cubic",
+  "parameters": {
+    "seed": 444,
+    "dx": 1,
+    "dz": 2,
+    "stdM": [
+      0.1
+    ],
+    "std_a": 1.0,
+    "prior_std_rho": 0.0,
+    "n_train_traj": 100,
+    "n_test_traj": 10,
+    "n_iters": 5000
+  }
+}

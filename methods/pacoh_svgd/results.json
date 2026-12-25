@@ -1,0 +1,71 @@
+{
+  "hardware": "NVIDIA GeForce RTX 5070",
+  "torch": "2.8.0+cu129",
+  "python": "3.11.13",
+  "runs": {
+    "cubic": {
+      "training": {
+        "train_seconds": 43.95602979999967,
+        "train_with_setup_and_save_seconds": 45.41200839995872,
+        "device": "cuda",
+        "n_tasks": 100,
+        "points_per_task": 100,
+        "particles": 5,
+        "iterations": 5000,
+        "hyperprior_mean": 0.0,
+        "hyperprior_std": 0.6931471824645996,
+        "lambda_": 100,
+        "beta": 100,
+        "score_coefficient": 0.009900990099009901
+      },
+      "predict": {
+        "rmse": 0.7953346382327062,
+        "mixture_nlpd": 3.0354947031691557,
+        "evaluation_seconds": 0.058810100017581135,
+        "context_points": 10,
+        "test_tasks": 10,
+        "held_out_points_per_task": 20
+      },
+      "epistemic": {
+        "rmse": 80.68165061084952,
+        "mixture_nlpd": 5.050374332173497,
+        "evaluation_seconds": 0.3335981999989599,
+        "context_points": 0,
+        "test_tasks": 10,
+        "held_out_points_per_task": 30
+      }
+    },
+    "wingrock": {
+      "training": {
+        "train_seconds": 150.05424230004428,
+        "train_with_setup_and_save_seconds": 151.52177059999667,
+        "device": "cuda",
+        "n_tasks": 500,
+        "points_per_task": 750,
+        "particles": 5,
+        "iterations": 5000,
+        "hyperprior_mean": 0.0,
+        "hyperprior_std": 0.20141328871250153,
+        "lambda_": 500,
+        "beta": 750,
+        "score_coefficient": 0.0013315579227696406
+      },
+      "predict": {
+        "rmse": 0.033134259109974494,
+        "mixture_nlpd": -2.385069892764292,
+        "evaluation_seconds": 0.12572950002504513,
+        "context_points": 49,
+        "test_tasks": 50,
+        "held_out_points_per_task": 201
+      },
+      "epistemic": {
+        "rmse": 0.9167195533203986,
+        "mixture_nlpd": 1.1958512305522608,
+        "evaluation_seconds": 0.21118280000519007,
+        "context_points": 0,
+        "test_tasks": 50,
+        "held_out_points_per_task": 250
+      }
+    }
+  }
+}

@@ -1,0 +1,172 @@
+[
+  {
+    "source": "wingrock分离全预测/main.py",
+    "snapshot": "reference_sources/separated/main.py",
+    "sha256": "bff2bddedf8b4ac6c3d00dcb58f152b0bf79e8c3fce6d87ba75541efa3b149fc"
+  },
+  {
+    "source": "wingrock分离全预测/utils.py",
+    "snapshot": "reference_sources/separated/utils.py",
+    "sha256": "266c24691a0f1a1c39e54248c126757e70912f052e6b31c920f98e05af4eceba"
+  },
+  {
+    "source": "wingrock分离全预测/data.py",
+    "snapshot": "reference_sources/separated/data.py",
+    "sha256": "0e37f25c1e903cbdd9c8a53f79bd0594d9e111e5a4cd801764ca878497853e19"
+  },
+  {
+    "source": "wingrock分离全预测/res.py",
+    "snapshot": "reference_sources/separated/res.py",
+    "sha256": "3519158b3aa1d53d5b6b7ef1f591b4679cd2d04c75d7512c6a33a274d050c97f"
+  },
+  {
+    "source": "wingrock分离全预测/learner.py",
+    "snapshot": "reference_sources/separated/learner.py",
+    "sha256": "54bb8260bcb34161043bdaf0442254a2bb6053c022efd3a5ea1c0e9ee2bd01ea"
+  },
+  {
+    "source": "wingrock分离全预测/wingrock/method.py",
+    "snapshot": "reference_sources/separated/wingrock/method.py",
+    "sha256": "25ca9e30e36848ab7d127c24727bb575fca2ab331839a5f92d35de033112422b"
+  },
+  {
+    "source": "wingrock分离全预测/wingrock/plot_methods.py",
+    "snapshot": "reference_sources/separated/wingrock/plot_methods.py",
+    "sha256": "8f664b82d1ef4879b7cbcf9c17de83325b028c9390a7838412b2790fdf1cbf00"
+  },
+  {
+    "source": "wingrock分离全预测/wingrock/utils_wr.py",
+    "snapshot": "reference_sources/separated/wingrock/utils_wr.py",
+    "sha256": "034417a21cc158be5f5ca0c5e87c89b9de8a497e20cac8a6a7c11dac658f7a75"
+  },
+  {
+    "source": "wingrock分离全预测/wingrock/wing_rock.py",
+    "snapshot": "reference_sources/separated/wingrock/wing_rock.py",
+    "sha256": "44a45226f1fbab667336375577e4ac8c0235eb6af6f0d63a277e1653a059a8ed"
+  },
+  {
+    "source": "wingrock分离全预测/gp_prior_learn/kernel.py",
+    "snapshot": "reference_sources/separated/gp_prior_learn/kernel.py",
+    "sha256": "2611c5fd10b1bb54ef66ba8e46e5974e3167e0c16d473350a4d4c7f12fe72002"
+  },
+  {
+    "source": "wingrock分离全预测/gp_prior_learn/ker_net.py",
+    "snapshot": "reference_sources/separated/gp_prior_learn/ker_net.py",
+    "sha256": "93cb17b3b17613fb892d56e339fa6d941a43468c96d5f6803741e8874fb2b41e"
+  },
+  {
+    "source": "wingrock分离全预测/gp_prior_learn/prior_learn.py",
+    "snapshot": "reference_sources/separated/gp_prior_learn/prior_learn.py",
+    "sha256": "cf8aeb9b1bf44e972d5e1808b41209adec38c41cf0802a45e03684d5f692b906"
+  },
+  {
+    "source": "wingrock分离全预测/gp_prior_learn/utils.py",
+    "snapshot": "reference_sources/separated/gp_prior_learn/utils.py",
+    "sha256": "6f6c0ef3d3f6af5de112b7cd11da2185d91517e98e91d45dfa74a0c45e4736f9"
+  },
+  {
+    "source": "wingrock分离全预测/data/dataset.pkl",
+    "snapshot": "reference_sources/separated/data/dataset.pkl",
+    "sha256": "ed04d93d7438a7a7e44378fbeab9bbd6f0d96fe0da499e67ab5eec6f3f2a3624"
+  },
+  {
+    "source": "wingrock分离全预测/data/log.pkl",
+    "snapshot": "reference_sources/separated/data/log.pkl",
+    "sha256": "fe673a7023face96b28eab14ad237eab50b9e6c64ed764cad1779567deab25d9"
+  },
+  {
+    "source": "wingrock全贝叶斯全预测/utils.py",
+    "snapshot": "reference_sources/full_bayesian/utils.py",
+    "sha256": "c62833bf29145b0c211786cda121fa2fca07a7ac564a0f28fa56bd2a48b73bd1"
+  },
+  {
+    "source": "wingrock全贝叶斯全预测/data.py",
+    "snapshot": "reference_sources/full_bayesian/data.py",
+    "sha256": "59765f4d1734dde20d4f7dc1c68445b806869da9654bdeae3545b676d4b0475f"
+  },
+  {
+    "source": "wingrock全贝叶斯全预测/learner.py",
+    "snapshot": "reference_sources/full_bayesian/learner.py",
+    "sha256": "ee79c626bd5308db0bc55b541ed4aa702afd28ebd77a490e288fd32e6e81e21d"
+  },
+  {
+    "source": "wingrock全贝叶斯全预测/main.py",
+    "snapshot": "reference_sources/full_bayesian/main.py",
+    "sha256": "f1bfbb02e4d6ad88e6997719416327a35ad57dd302486edf1a75a9b4c9e10ebd"
+  },
+  {
+    "source": "wingrock全贝叶斯全预测/res.py",
+    "snapshot": "reference_sources/full_bayesian/res.py",
+    "sha256": "8bda29e284bde44d5175239ec515e0d8a6c90aec863d351788c0be844d226968"
+  },
+  {
+    "source": "wingrock全贝叶斯全预测/tool.py",
+    "snapshot": "reference_sources/full_bayesian/tool.py",
+    "sha256": "4d33c553c6f98cc5810bb6999668282495350de1f7e439f0beae236b03cae872"
+  },
+  {
+    "source": "wingrock全贝叶斯全预测/plot_epistemic_analysis.py",
+    "snapshot": "reference_sources/full_bayesian/plot_epistemic_analysis.py",
+    "sha256": "d0f00a0c6727fa85e557d8430b2ab9ba1e4f784d9e3d2f20551ae06acb388af3"
+  },
+  {
+    "source": "wingrock全贝叶斯全预测/plot_epistemic_expanded.py",
+    "snapshot": "reference_sources/full_bayesian/plot_epistemic_expanded.py",
+    "sha256": "04c92895b4effc520d897c5ad4d296bc17d886a1535fbe2d66db5056b8d26369"
+  },
+  {
+    "source": "wingrock全贝叶斯全预测/gp_prior_learn/kernel.py",
+    "snapshot": "reference_sources/full_bayesian/gp_prior_learn/kernel.py",
+    "sha256": "7a6f817524431e685be1dccde6ef6924402d50f0f553e024e318fb799ffa96f6"
+  },
+  {
+    "source": "wingrock全贝叶斯全预测/gp_prior_learn/ker_net.py",
+    "snapshot": "reference_sources/full_bayesian/gp_prior_learn/ker_net.py",
+    "sha256": "5b72b08deb4e3b07fcb30bc717932cff7ccc9cd395f2970fef99ddf786c48956"
+  },
+  {
+    "source": "wingrock全贝叶斯全预测/gp_prior_learn/prior_learn.py",
+    "snapshot": "reference_sources/full_bayesian/gp_prior_learn/prior_learn.py",
+    "sha256": "c87c5634a7f8854a7bd5b5b607e2e8d0d704f406322ab77e791d4f86772b8368"
+  },
+  {
+    "source": "wingrock全贝叶斯全预测/gp_prior_learn/utils.py",
+    "snapshot": "reference_sources/full_bayesian/gp_prior_learn/utils.py",
+    "sha256": "4050d7d5665a02701c6a9fcc8f79bad9531ca8bab287e1f2abf1bd67f4e4fb47"
+  },
+  {
+    "source": "wingrock全贝叶斯全预测/wingrock/method.py",
+    "snapshot": "reference_sources/full_bayesian/wingrock/method.py",
+    "sha256": "a4ba33ca5459c272689defddbb7a2c640834f026f9c5a0d64dfe5909a626a6cc"
+  },
+  {
+    "source": "wingrock全贝叶斯全预测/wingrock/plot_methods.py",
+    "snapshot": "reference_sources/full_bayesian/wingrock/plot_methods.py",
+    "sha256": "1fcf9bc39cc541338147b8da7d3dda7564ff391ea3cb0c3e4be2617afbc12d01"
+  },
+  {
+    "source": "wingrock全贝叶斯全预测/wingrock/utils_wr.py",
+    "snapshot": "reference_sources/full_bayesian/wingrock/utils_wr.py",
+    "sha256": "926c17d63ccedf491aad59c3a3210e6c15d1d0e68628b99c2717ace3276bb7a7"
+  },
+  {
+    "source": "wingrock全贝叶斯全预测/wingrock/wing_rock.py",
+    "snapshot": "reference_sources/full_bayesian/wingrock/wing_rock.py",
+    "sha256": "6e0b90255c73f4e38c2189b06644822d05007002043664d2ad02d7de8b623919"
+  },
+  {
+    "source": "wingrock全贝叶斯全预测/data/dataset.pkl",
+    "snapshot": "reference_sources/full_bayesian/data/dataset.pkl",
+    "sha256": "e649b73f0d0833b0c6a074706d9c9dfdcfc4beb63b1d64c56e684ee7b04ea432"
+  },
+  {
+    "source": "wingrock全贝叶斯全预测/data/pretrain_log.pkl",
+    "snapshot": "reference_sources/full_bayesian/data/pretrain_log.pkl",
+    "sha256": "c1efbbfb234b6e16b5364ae1bb9cb31dedaa59dd1dead24f257f03506b6efaff"
+  },
+  {
+    "source": "wingrock全贝叶斯全预测/data/log.pkl",
+    "snapshot": "reference_sources/full_bayesian/data/log.pkl",
+    "sha256": "f404c12cbd456c94cd9a5fdf35f23c5eee701014b00d16cebd84c19d24a6ac39"
+  }
+]

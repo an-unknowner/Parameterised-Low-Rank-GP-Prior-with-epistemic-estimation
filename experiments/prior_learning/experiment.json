@@ -1,0 +1,6 @@
+{
+  "default_method": "separated",
+  "methods": {
+    "separated": "experiments.prior_learning.methods.separated.method"
+  }
+}

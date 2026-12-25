@@ -1,0 +1,22 @@
+{
+  "dynamics": "wingrock",
+  "parameters": {
+    "device": "cpu",
+    "seed": 444,
+    "n_train_traj": 3,
+    "n_test_traj": 5,
+    "train_time": 0.2,
+    "test_time": 0.2,
+    "n_iters": 1,
+    "n_mean": 1,
+    "n_cov": 1,
+    "scheduler": "exp",
+    "print_every": 1
+  },
+  "evaluation": {
+    "trajectory_id": 0,
+    "identify_start": 0.0,
+    "identify_end": 0.1,
+    "n_samples": 2
+  }
+}

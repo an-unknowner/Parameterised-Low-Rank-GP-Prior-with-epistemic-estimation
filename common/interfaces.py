@@ -1,0 +1,16 @@
+"""Public extension contracts implemented by experiment method modules."""
+
+from typing import Protocol, Any
+from argparse import Namespace
+
+
+class MethodAPI(Protocol):
+    def build_config(self) -> Namespace: ...
+    def train(self, cfg: Namespace) -> Any: ...
+    def predict(self, cfg: Namespace) -> dict: ...
+    def plot(self, cfg: Namespace) -> Any: ...
+
+
+class DatasetAPI(Protocol):
+    # Save train/test x,y,yn shaped [trajectory,time,dimension] to cfg.dataset_path.
+    def generate(self, cfg: Namespace, method: str) -> Any: ...

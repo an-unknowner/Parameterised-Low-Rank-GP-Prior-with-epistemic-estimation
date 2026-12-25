@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-03",
+  "algorithm_files_with_unchanged_function_bodies": [
+    "separated/learner.py",
+    "separated/data.py",
+    "separated/gp_prior_learn/prior_learn.py",
+    "separated/gp_prior_learn/ker_net.py",
+    "separated/gp_prior_learn/kernel.py",
+    "separated/gp_prior_learn/utils.py",
+    "full_bayesian/learner.py",
+    "full_bayesian/data.py",
+    "full_bayesian/gp_prior_learn/prior_learn.py",
+    "full_bayesian/gp_prior_learn/ker_net.py",
+    "full_bayesian/gp_prior_learn/kernel.py",
+    "full_bayesian/gp_prior_learn/utils.py"
+  ],
+  "completed_runs": [
+    "outputs/prior_learning/wingrock/separated/validation01/run_20261103T155711309340_all.json",
+    "outputs/prior_learning/wingrock/separated/validation01/run_20261103T160010454864_plot.json",
+    "outputs/prior_epistemic/wingrock/full_bayesian/validation01/run_20261103T155718562212_all.json",
+    "outputs/prior_epistemic/wingrock/full_bayesian/validation01/run_20261103T160007698313_epistemic.json",
+    "outputs/prior_epistemic/wingrock/full_bayesian/validation01/run_20261103T160013987107_plot.json"
+  ],
+  "finite_result_arrays": 42,
+  "figures": [
+    "outputs/prior_learning/wingrock/separated/validation01/figures/traj_identify_0.png",
+    "outputs/prior_learning/wingrock/separated/validation01/figures/figure_01.png",
+    "outputs/prior_epistemic/wingrock/full_bayesian/validation01/figures/figure_01.png",
+    "outputs/prior_epistemic/wingrock/full_bayesian/validation01/figures/figure_02.png",
+    "outputs/prior_epistemic/wingrock/full_bayesian/validation01/figures/figure_03.png",
+    "outputs/prior_epistemic/wingrock/full_bayesian/validation01/figures/figure_04.png",
+    "outputs/prior_epistemic/wingrock/full_bayesian/validation01/figures/figure_05.png",
+    "outputs/prior_epistemic/wingrock/full_bayesian/validation01/figures/stage2/traj_identify_0.png"
+  ],
+  "source_snapshot_pairs": 34,
+  "legacy_checkpoint_load": "passed; both methods; CPU forward finite",
+  "limitations": [
+    "Only tiny smoke runs, not full-scale retraining",
+    "No scientific equivalence to manuscript claimed"
+  ]
+}

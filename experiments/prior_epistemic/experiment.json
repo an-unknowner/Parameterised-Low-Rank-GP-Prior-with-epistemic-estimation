@@ -1,0 +1,7 @@
+{
+  "default_method": "full_bayesian",
+  "methods": {
+    "full_bayesian": "experiments.prior_epistemic.methods.full_bayesian.method",
+    "pacoh_svgd": "methods.pacoh_svgd.adapter"
+  }
+}

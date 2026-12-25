@@ -1,0 +1,9 @@
+{
+  "dynamics": "wingrock",
+  "parameters": {
+    "seed": 4444,
+    "n_iters": 5000,
+    "n_particles": 10,
+    "batch_size": 64
+  }
+}

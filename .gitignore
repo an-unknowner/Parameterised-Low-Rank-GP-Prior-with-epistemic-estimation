@@ -1,7 +1,12 @@
-# data source and trained model result
-/data/*
-/his_data/
+__pycache__/
+*.py[cod]
+outputs/
+.venv/
+artifacts/reference/**/*.pkl
 
-# compile docs
+# Local formatting tools
+.format_tools/
+
+# Local IDE settings and temporary backups
 /.idea/
-/__pycache__/
+/tmp/

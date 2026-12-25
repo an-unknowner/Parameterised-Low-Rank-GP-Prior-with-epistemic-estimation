@@ -1,0 +1,5 @@
+[tool.black]
+line-length = 100
+target-version = ['py311']
+# 原始参考快照具有哈希校验；运行输出与本地工具不参与格式化。
+force-exclude = '/(reference_sources|outputs|\.format_tools)/'
